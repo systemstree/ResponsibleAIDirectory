@@ -58,6 +58,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [The Bletchley Declaration](https://bletchleydeclaration.com/)
 - [Ban the Bots: AI's Impact On Jobs, Family, and Environment](https://www.banthebots.org/)
 - [Artificial Power: 2025 Landscape Report by AI Now Institute](https://ainowinstitute.org/publications/research/ai-now-2025-landscape-report)
+- - [10 AI dangers and risks and how to manage them](www.ibm.com/think/insights/10-ai-dangers-and-risks-and-how-to-manage-them)
 
 
 # AI Risks Examples
