@@ -66,7 +66,8 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [AI models abandon climate facts at the first sign of user push-back, UNESCO-UCL report shows](https://www.unesco.org/en/articles/ai-models-abandon-climate-facts-first-sign-user-push-back-unesco-ucl-report-shows)
 
 # Rebound Effects of AI
-- [AI Undermines Decades of Research on Human Happiness by Rachel Thomas](https://www.fast.ai/posts/2026-12-15-ai-miserable/)
+- [AI Undermines Decades of Research on Human Happiness - Part 1 by Rachel Thomas](https://www.fast.ai/posts/2026-12-09-problem-finding/)
+- [AI Undermines Decades of Research on Human Happiness - Part 2 by Rachel Thomas](https://www.fast.ai/posts/2026-12-15-ai-miserable/)
   
 # Responsible AI Tools
 - [Ecocost: ecocost calculates the carbon emissions, energy use and water use of each AI inference request.](https://github.com/GooeyAI/ecocost)
