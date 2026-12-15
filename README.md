@@ -68,6 +68,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 # Rebound Effects of AI
 - [AI Undermines Decades of Research on Human Happiness - Part 1 by Rachel Thomas](https://www.fast.ai/posts/2026-12-09-problem-finding/)
 - [AI Undermines Decades of Research on Human Happiness - Part 2 by Rachel Thomas](https://www.fast.ai/posts/2026-12-15-ai-miserable/)
+- [AI Agents Push Humans Out of the Loop by Margaret Mitchell, Avijit Ghosh, Samir Passi](https://arxiv.org/abs/2608.23642)
   
 # Responsible AI Tools
 - [Ecocost: ecocost calculates the carbon emissions, energy use and water use of each AI inference request.](https://github.com/GooeyAI/ecocost)
