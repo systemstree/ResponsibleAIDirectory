@@ -65,6 +65,9 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [Health Disinformation Use Case Highlighting the Urgent Need for Artificial Intelligence VigilanceWeapons of Mass Disinformation by  Bradley D. Menz, BPharm(Hons); Natansh D. Modi, BPharm(Hons); Michael J. Sorich, PhD;  Ashley M. Hopkins, PhD](https://jamanetwork.com/journals/jamainternalmedicine/article-abstract/2811333)
 - [AI models abandon climate facts at the first sign of user push-back, UNESCO-UCL report shows](https://www.unesco.org/en/articles/ai-models-abandon-climate-facts-first-sign-user-push-back-unesco-ucl-report-shows)
 
+# Rebound Effects of AI
+- [AI Undermines Decades of Research on Human Happiness by Rachel Thomas](https://www.fast.ai/posts/2026-12-15-ai-miserable/)
+  
 # Responsible AI Tools
 - [Ecocost: ecocost calculates the carbon emissions, energy use and water use of each AI inference request.](https://github.com/GooeyAI/ecocost)
 - [Frugal AI](https://frugalaicalc.com/)
