@@ -24,6 +24,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [Where AI meets the power system by Ornaq: Independent data, modelling and policy analysis on how Europe powers AI. For policymakers, grid operators, developers and investors.](https://ornaq.ai/)
 - [15-Minute Lesson Plan: Reporting on Teen Activism and A.I. Data Centers](https://www.nytimes.com/2026/10/29/learning/15-minute-lesson-plan-reporting-on-teen-activism-and-ai-data-centers.html)
 - [What AI is Not: A critical AI literacy framework for practitioners](https://weandai.org/what-ai-is-not/)
+- [How much energy does AI inference use?](https://cleerdash.sustainableaigroup.com/)
 
 # Sustainable AI Research Papers
 - [From Efficiency Gains to Rebound Effects: The Problem of Jevons' Paradox in AI's Polarized Environmental Debate by Alexandra Sasha Luccioni, Emma Strubell, Kate Crawford](https://dl.acm.org/doi/full/10.1145/3715275.3732007)
