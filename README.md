@@ -49,6 +49,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 
 # AI Ethics in Education
 - [Report​ - MIT’s Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training](https://aiandeducation.mit.edu/report/)
+- [Cognitive Resonance: The 50 Percent Problem by Benjamin Riley](https://nepc.colorado.edu/blog/50-percent-problem)
 
 # AI Risks
 - [The AI Risk Repository: A meta-review, database, and taxonomy of risks from artificial intelligence by Peter Slattery, Alexander K. Saeri, Emily A. C. Grundy, Jess Graham, Michael Noetel, Risto Uuk, James Dao, Soroush Pour, Stephen Casper, Neil Thompson
