@@ -46,6 +46,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [Recommendation on the Ethics of Artificial Intelligence by UNESCO](https://unesdoc.unesco.org/ark:/48223/pf0000380455)
 - [OECD AI Principles](https://www.oecd.org/en/topics/sub-issues/ai-principles.html)
 - [Ethics and governance of artificial intelligence for health by WHO](https://www.who.int/publications/i/item/9789240029200)
+- [White Papers: Oxford Institute for Ethics in AI](https://www.oxford-aiethics.ox.ac.uk/white-papers)
 
 # AI Ethics in Education
 - [Report​ - MIT’s Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training](https://aiandeducation.mit.edu/report/)
