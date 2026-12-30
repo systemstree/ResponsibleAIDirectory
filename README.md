@@ -73,6 +73,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [AI Undermines Decades of Research on Human Happiness - Part 2 by Rachel Thomas](https://www.fast.ai/posts/2026-12-15-ai-miserable/)
 - [AI Agents Push Humans Out of the Loop by Margaret Mitchell, Avijit Ghosh, Samir Passi](https://arxiv.org/abs/2608.23642)
 - [LLMorphism: When humans come to see themselves as language models by Valerio Capraro](https://arxiv.org/pdf/2605.05419)
+- [Rebound Effects Caused by Artificial Intelligence and Automation in Private Life and Industry by Wolfgang Ertel and Christopher Bonenberger](https://www.mdpi.com/2071-1050/17/5/1988)
   
 # Responsible AI Tools
 - [Ecocost: ecocost calculates the carbon emissions, energy use and water use of each AI inference request.](https://github.com/GooeyAI/ecocost)
