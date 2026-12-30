@@ -65,6 +65,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [Ban the Bots: AI's Impact On Jobs, Family, and Environment](https://www.banthebots.org/)
 - [Artificial Power: 2025 Landscape Report by AI Now Institute](https://ainowinstitute.org/publications/research/ai-now-2025-landscape-report)
 - [10 AI dangers and risks and how to manage them](www.ibm.com/think/insights/10-ai-dangers-and-risks-and-how-to-manage-them)
+- [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? by Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell](https://dl.acm.org/doi/10.1145/3442188.3445922)
 
 
 # AI Risks Examples
