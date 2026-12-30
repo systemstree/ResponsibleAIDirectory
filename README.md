@@ -48,6 +48,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [Ethics and governance of artificial intelligence for health by WHO](https://www.who.int/publications/i/item/9789240029200)
 - [White Papers: Oxford Institute for Ethics in AI](https://www.oxford-aiethics.ox.ac.uk/white-papers)
 - [AI Ethics in and for the Global South: Universal Vs. Situated Approaches by Dr. Deepa Singh](https://medium.com/@deepa.asingh/ai-ethics-in-and-for-the-global-south-universal-vs-situated-approaches-e30f56e13b66)
+- [A Unified Framework of Five Principles for AI in Society by Luciano Floridi and Josh Cowls](https://hdsr.mitpress.mit.edu/pub/l0jsh9d1/release/)
 
 # AI Ethics in Education
 - [Report​ - MIT’s Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training](https://aiandeducation.mit.edu/report/)
