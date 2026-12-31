@@ -73,7 +73,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [10 AI dangers and risks and how to manage them](www.ibm.com/think/insights/10-ai-dangers-and-risks-and-how-to-manage-them)
 - [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big? by Emily M. Bender, Timnit Gebru, Angelina McMillan-Major, Shmargaret Shmitchell](https://dl.acm.org/doi/10.1145/3442188.3445922)
 - [Mapping the Ethics of Generative AI: A Comprehensive Scoping Review by Thilo Hagendorff](https://arxiv.org/pdf/2402.08323)
-- [Mapping the Ethics of Generative AI Tree by Thilo Hagendorff](https://arxiv.org/pdf/2402.08323)
+- [Mapping the Ethics of Generative AI Tree by Thilo Hagendorff](https://www.thilo-hagendorff.info/ethics-of-generative-ai/tree.html)
 
 
 # AI Risks Examples
