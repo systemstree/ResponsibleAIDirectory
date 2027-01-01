@@ -47,10 +47,13 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [OECD AI Principles](https://www.oecd.org/en/topics/sub-issues/ai-principles.html)
 - [Ethics and governance of artificial intelligence for health by WHO](https://www.who.int/publications/i/item/9789240029200)
 - [White Papers: Oxford Institute for Ethics in AI](https://www.oxford-aiethics.ox.ac.uk/white-papers)
-- [AI Ethics in and for the Global South: Universal Vs. Situated Approaches by Dr. Deepa Singh](https://medium.com/@deepa.asingh/ai-ethics-in-and-for-the-global-south-universal-vs-situated-approaches-e30f56e13b66)
 - [A Unified Framework of Five Principles for AI in Society by Luciano Floridi and Josh Cowls](https://hdsr.mitpress.mit.edu/pub/l0jsh9d1/release/)
 - [Artificial Intelligence: Ethics in Practice by Jessica Cusins Newman and Rajvardhan Oak](https://files.usenix.org/s3fs-public/cdn/spring20_04_cussins.pdf)
 - [The ethics of artificial intelligence: Issues and initiatives](https://www.europarl.europa.eu/RegData/etudes/STUD/2020/634452/EPRS_STU(2020)634452_EN.pdf)
+
+# On AI Ethics Research - Papers providing a critical lens of how AI research is conducted
+- [Distributive Epistemic Injustice in AI Ethics: A Co-productionist Account of Global North-South Politics in Knowledge Production by Abdullah Hasan Safir, Kerry McInerney, Alan F. Blackwell, Ramit Debnath](https://dl.acm.org/doi/10.1145/3715275.3732136)
+- [AI Ethics in and for the Global South: Universal Vs. Situated Approaches by Dr. Deepa Singh](https://medium.com/@deepa.asingh/ai-ethics-in-and-for-the-global-south-universal-vs-situated-approaches-e30f56e13b66)
 
 # Published AI Principles
 - [Asilomar AI Principles](https://futureoflife.org/open-letter/ai-principles/)
