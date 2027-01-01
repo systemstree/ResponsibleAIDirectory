@@ -54,6 +54,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 
 [Published AI Principles]
 - [Asilomar AI Principles](https://futureoflife.org/open-letter/ai-principles/)
+- [OECD AI Principles](https://www.oecd.org/en/topics/sub-issues/ai-principles.html)
 
 
 # AI Ethics in Education
