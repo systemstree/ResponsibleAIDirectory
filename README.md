@@ -52,7 +52,7 @@ These resources can be used to spread awareness about the impact of AI on societ
 - [Artificial Intelligence: Ethics in Practice by Jessica Cusins Newman and Rajvardhan Oak](https://files.usenix.org/s3fs-public/cdn/spring20_04_cussins.pdf)
 - [The ethics of artificial intelligence: Issues and initiatives](https://www.europarl.europa.eu/RegData/etudes/STUD/2020/634452/EPRS_STU(2020)634452_EN.pdf)
 
-[Published AI Principles]
+# Published AI Principles
 - [Asilomar AI Principles](https://futureoflife.org/open-letter/ai-principles/)
 - [OECD AI Principles](https://www.oecd.org/en/topics/sub-issues/ai-principles.html)
 
